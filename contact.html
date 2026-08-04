@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — TerraWoods Realty</title>
+<meta name="description" content="Let's build the future together. Contact TerraWoods Realty for homes, investment opportunities, and development partnerships.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><img src="assets/logo-mark.png" alt="TerraWoods Realty logo"><span class="brand-text"><span class="b1">TERRA <span>WOODS</span></span><span class="b2">Realty</span></span></a>
+    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="blog.html">Blogs</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="contact.html" class="btn btn-primary nav-cta">Enquire Now</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="page-hero has-img" style="--bg:url('assets/img/about-land.jpg')">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+    <h1>Let's Build the Future Together</h1>
+    <p>Whether you are looking for your next home, exploring investment opportunities, or seeking development partnerships, our team is ready to assist.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container split" style="align-items:start">
+    <!-- FORM -->
+    <div class="reveal card" style="padding:36px">
+      <h2 style="font-size:1.6rem;margin-bottom:6px">Send us an enquiry</h2>
+      <p style="margin-bottom:24px">Fill in the form and our team will get back to you shortly.</p>
+      <form id="contactForm" class="form-grid">
+        <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" placeholder="Your full name" required></div>
+        <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" placeholder="+91 00000 00000" required></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="you@example.com" required></div>
+        <div class="field"><label for="interest">Project Interest</label>
+          <select id="interest" name="interest">
+            <option value="">Select an option</option>
+            <option>Forest Nation</option>
+            <option>Residential Community</option>
+            <option>Plotted Development</option>
+            <option>Premium Villa</option>
+            <option>Investment Opportunity</option>
+            <option>Development Partnership</option>
+            <option>General Enquiry</option>
+          </select>
+        </div>
+        <div class="field full"><label for="message">Message</label><textarea id="message" name="message" placeholder="Tell us how we can help..."></textarea></div>
+        <div class="field full">
+          <button type="submit" class="btn btn-primary" style="width:100%">Submit Enquiry</button>
+          <p id="formNote" style="display:none;margin-top:16px;color:var(--green);font-weight:600;background:var(--cream-2);padding:14px;border-radius:10px"></p>
+        </div>
+      </form>
+    </div>
+
+    <!-- INFO -->
+    <div class="reveal" style="display:grid;gap:18px">
+      <div class="info-card"><div class="ico">✉️</div><div><h3>Email Us</h3><p><a href="mailto:info@terrawoods.in">info@terrawoods.in</a></p></div></div>
+      <div class="info-card"><div class="ico">📞</div><div><h3>Call Us</h3><p><a href="tel:+919959699963">+91 99596 99963</a></p></div></div>
+      <div class="info-card"><div class="ico">📍</div><div><h3>Location</h3><p>India</p></div></div>
+      <div class="info-card"><div class="ico" style="background:none;padding:0;overflow:hidden"><img src="assets/img/fn-logo-original.png" alt="Forest Nation" style="width:48px;height:48px;border-radius:10px;object-fit:cover"></div><div><h3>Featured Project — Forest Nation</h3><p><a href="https://forestnation.in/" target="_blank" rel="noopener">forestnation.in</a></p></div></div>
+      <div class="card" style="background:var(--green);color:#fff;border-color:var(--green)">
+        <h3 style="color:#fff;font-family:var(--serif)">We listen first, advise second.</h3>
+        <p style="color:rgba(255,255,255,.9);margin-bottom:0">No pressure — just an honest conversation about your goals, whether that's finding a home or securing a strategic investment.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/logo-mark.png" alt="TerraWoods Realty" style="height:50px"><span class="brand-text"><span class="b1">TERRA <span>WOODS</span></span><span class="b2">Realty</span></span></a>
+        <p class="tagline">Where the strength of land and the vitality of nature come together to create thriving communities.</p>
+      </div>
+      <div><h4>Explore</h4><ul class="foot-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="projects.html">Projects</a></li><li><a href="blog.html">Blogs</a></li></ul></div>
+      <div><h4>Company</h4><ul class="foot-links"><li><a href="contact.html">Contact Us</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="https://forestnation.in/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px"><img src="assets/img/fn-logo-original.png" alt="" style="width:22px;height:22px;border-radius:5px;object-fit:cover">Forest Nation</a></li></ul></div>
+      <div><h4>Get in Touch</h4><ul class="foot-links"><li><a href="mailto:info@terrawoods.in">info@terrawoods.in</a></li><li><a href="tel:+919959699963">+91 99596 99963</a></li><li><a href="contact.html">Request a Site Visit</a></li><li>India</li></ul></div>
+    </div>
+    <div class="foot-bottom"><span>&copy; 2026 TerraWoods Realty. All rights reserved.</span><span>Where Land Becomes Legacy.</span></div>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>

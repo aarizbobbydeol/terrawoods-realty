@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Forest Nation">
+  <defs>
+    <linearGradient id="fnG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#27684f"/>
+      <stop offset="1" stop-color="#1F4E40"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="96" fill="url(#fnG)"/>
+  <circle cx="100" cy="100" r="86" fill="none" stroke="#D4A843" stroke-width="2.5" opacity="0.85"/>
+  <!-- leaf / sprout motif -->
+  <path d="M100 40 C112 52 112 66 100 78 C88 66 88 52 100 40 Z" fill="#D4A843"/>
+  <path d="M100 78 C100 66 100 54 100 44" stroke="#1F4E40" stroke-width="2" fill="none" opacity=".5"/>
+  <!-- monogram -->
+  <text x="100" y="138" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-size="74" font-weight="700" fill="#D4A843" letter-spacing="2">FN</text>
+  <!-- wordmark arc base -->
+  <text x="100" y="170" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="13" letter-spacing="3" fill="#ffffff" opacity=".9">FOREST NATION</text>
+</svg>
